@@ -160,7 +160,7 @@
     const tex = gl.createTexture();
     gl.bindTexture(gl.TEXTURE_2D, tex);
     for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR],
-                          [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]])
+    [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]])
       gl.texParameteri(gl.TEXTURE_2D, k, v);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA16F, w, h, 0, gl.RGBA, gl.HALF_FLOAT, null);
     const fbo = gl.createFramebuffer();
@@ -277,8 +277,10 @@
         const line = { size: [W, H], a: [mouse.px, mouse.py], b: [mouse.x, mouse.y] };
         const k = SETTINGS.force / dt;
         const clampV = v => Math.max(-600, Math.min(600, v));
-        run(P.splat, vel.write, { ...line, src: vel.read, r: SETTINGS.trail * 2, paint: false,
-          value: [clampV(dx / W * vel.read.w * k), clampV(dy / H * vel.read.h * k)] }); vel.swap();
+        run(P.splat, vel.write, {
+          ...line, src: vel.read, r: SETTINGS.trail * 2, paint: false,
+          value: [clampV(dx / W * vel.read.w * k), clampV(dy / H * vel.read.h * k)]
+        }); vel.swap();
         run(P.splat, dye.write, { ...line, src: dye.read, r: SETTINGS.trail, paint: true, value: [0, 0] }); dye.swap();
       }
 
@@ -307,8 +309,10 @@
     // light theme: 237 turns paper (251) into dark paper (14). dark theme: full invert.
     const dark = prefersDark.matches !== Boolean(theme && theme.checked);
     const ink = dark ? [1, 1, 1] : [237 / 255, 237 / 255, 235 / 255];
-    run(P.show, null, { dye: dye.read, vel: vel.read, velTexel: texel, size: [W, H],
-      mouse: [mouse.x, mouse.y], r: size, ink, pour: poured, cols: grid.cols || 1, perWave: grid.perWave || 1, waves: grid.waves || 1 });
+    run(P.show, null, {
+      dye: dye.read, vel: vel.read, velTexel: texel, size: [W, H],
+      mouse: [mouse.x, mouse.y], r: size, ink, pour: poured, cols: grid.cols || 1, perWave: grid.perWave || 1, waves: grid.waves || 1
+    });
 
     // sleep once nothing is moving, so an idle page costs nothing
     const settled = pourStart < 0 && now - lastMove > 2500 && Math.abs(goal - size) < 0.1;

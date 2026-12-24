@@ -1,297 +1,505 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yugant Puri portfolio</title>
-<meta name="claude:search" content="Personal portfolio of Yugant Puri, a computer engineering student in Kathmandu, written as an electronics component datasheet with expandable project entries, a research progress panel and a technical constellation. Black ink on white paper with a light and dark switch and a fluid cursor. Built with HTML, CSS and JavaScript.">
-<meta name="description" content="Yugant Puri, computer engineering student. Entity recognition research, GPU computing, edge vision and embedded systems.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=DM+Mono:wght@400;500&family=Reenie+Beanie&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yugant Puri portfolio</title>
+  <meta name="claude:search"
+    content="Personal portfolio of Yugant Puri, a computer engineering student in Kathmandu, written as an electronics component datasheet with expandable project entries, a research progress panel and a technical constellation. Black ink on white paper with a light and dark switch and a fluid cursor. Built with HTML, CSS and JavaScript.">
+  <meta name="description"
+    content="Yugant Puri, computer engineering student. Entity recognition research, GPU computing, edge vision and embedded systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=DM+Mono:wght@400;500&family=Reenie+Beanie&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<input type="checkbox" id="theme" class="sr" aria-label="Dark mode">
-<a class="skip" href="#main">Skip to content</a>
+  <input type="checkbox" id="theme" class="sr" aria-label="Dark mode">
+  <a class="skip" href="#main">Skip to content</a>
 
-<!-- ───────── Navigation ───────── -->
-<nav class="nav" aria-label="Sections">
-  <a class="logo" href="#top" aria-label="Yugant Puri, top of page">YP</a>
-  <a href="#work"><i>1</i>Work</a>
-  <a href="#research"><i>2</i>Lab</a>
-  <a href="#stack"><i>3</i>Stack</a>
-  <a href="#about"><i>4</i>About</a>
-  <label class="mode" for="theme" title="Switch between light and dark"><span class="sr">Toggle dark mode</span><span class="disc" aria-hidden="true"></span></label>
-  <a class="cta" href="#contact">Mail ↗</a>
-</nav>
+  <!-- ───────── Navigation ───────── -->
+  <nav class="nav" aria-label="Sections">
+    <a class="logo" href="#top" aria-label="Yugant Puri, top of page">YP</a>
+    <a href="#work"><i>1</i>Work</a>
+    <a href="#research"><i>2</i>Lab</a>
+    <a href="#stack"><i>3</i>Stack</a>
+    <a href="#about"><i>4</i>About</a>
+    <label class="mode" for="theme" title="Switch between light and dark"><span class="sr">Toggle dark mode</span><span
+        class="disc" aria-hidden="true"></span></label>
+    <a class="cta" href="#contact">Mail ↗</a>
+  </nav>
 
-<main id="main">
+  <main id="main">
 
-<!-- ───────── Title block ───────── -->
-<div class="page" id="top">
-  <div class="strip"><span><b>YP-2026</b> · Computer engineering student · Kathmandu, Nepal</span><span>Datasheet YPDS-001A · Revised December 2026</span></div>
-  <section class="hero" aria-labelledby="name">
-    <div class="who">
-      <p class="part">Currently building</p>
-      <h1 id="name"><span>Yugant</span><span class="o">Puri</span></h1>
-    </div>
-    <div class="side">
-      <p class="sub">A computer engineering student interested in machine learning, GPU computing and the systems underneath.</p>
-      <button class="term-btn" type="button" aria-controls="terminal" aria-expanded="false" hidden><span aria-hidden="true">&gt;_</span> Open terminal</button>
-      <div class="term" id="terminal" role="group" aria-label="Command terminal" hidden>
-        <div class="term-bar"><button class="term-close" type="button" aria-label="Close terminal" title="Close"></button><i aria-hidden="true"></i><i aria-hidden="true"></i><span>yugant — zsh</span></div>
-        <div class="term-body">
-          <div class="term-out" role="log" aria-label="Terminal output" tabindex="0"><div class="term-line">Type help for commands. Press Esc to close.</div></div>
-          <label class="term-row">
-            <span aria-hidden="true">&gt;</span>
-            <span class="term-field">
-              <input class="term-input" type="text" placeholder=" " aria-label="Terminal command. Type help for commands." autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="80">
-              <span class="term-caret" aria-hidden="true">_</span>
-            </span>
-          </label>
+
+    <div class="page" id="top">
+      <div class="strip"><span><b>YP-2026</b> · Computer engineering student · Kathmandu, Nepal</span><span>Datasheet
+          YPDS-001A · Revised December 2026</span></div>
+      <section class="hero" aria-labelledby="name">
+        <div class="who">
+          <p class="part">Currently building</p>
+          <h1 id="name"><span>Yugant</span><span class="o">Puri</span></h1>
         </div>
-      </div>
+        <div class="side">
+          <p class="sub">A computer engineering student interested in machine learning, GPU computing and the systems
+            underneath.</p>
+          <button class="term-btn" type="button" aria-controls="terminal" aria-expanded="false" hidden><span
+              aria-hidden="true">&gt;_</span> Open terminal</button>
+          <div class="term" id="terminal" role="group" aria-label="Command terminal" hidden>
+            <div class="term-bar"><button class="term-close" type="button" aria-label="Close terminal"
+                title="Close"></button><i aria-hidden="true"></i><i aria-hidden="true"></i><span>yugant — zsh</span>
+            </div>
+            <div class="term-body">
+              <div class="term-out" role="log" aria-label="Terminal output" tabindex="0">
+                <div class="term-line">Type help for commands. Press Esc to close.</div>
+              </div>
+              <label class="term-row">
+                <span aria-hidden="true">&gt;</span>
+                <span class="term-field">
+                  <input class="term-input" type="text" placeholder=" "
+                    aria-label="Terminal command. Type help for commands." autocomplete="off" autocapitalize="off"
+                    autocorrect="off" spellcheck="false" enterkeyhint="go" maxlength="80">
+                  <span class="term-caret" aria-hidden="true">_</span>
+                </span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="feat">
+          <h2>Features</h2>
+          <ul style="display:contents">
+            <li>Computer Engineering at IOE Pulchowk Campus, since November 2024</li>
+            <li>Python, C and C++, all the way down to CUDA kernels</li>
+            <li>Researching entity recognition beyond conventional names</li>
+            <li>Edge vision experiments running YOLO on a Raspberry Pi</li>
+            <li>Learns by building, then refines</li>
+            <li>Open to entry-level roles, collaborations and good conversations</li>
+          </ul>
+        </div>
+        <!-- Hero visual: reserved for the three.js piece -->
+      </section>
     </div>
-      <div class="feat">
-        <h2>Features</h2>
-        <ul style="display:contents">
-          <li>Computer Engineering at IOE Pulchowk Campus, since November 2024</li>
-          <li>Python, C and C++, all the way down to CUDA kernels</li>
-          <li>Researching entity recognition beyond conventional names</li>
-          <li>Edge vision experiments running YOLO on a Raspberry Pi</li>
-          <li>Learns by building, then refines</li>
-          <li>Open to entry-level roles, collaborations and good conversations</li>
-        </ul>
-      </div>
-    <!-- Hero visual: reserved for the three.js piece -->
-  </section>
-</div>
 
-<!-- ───────── Shared section frame ───────── -->
+    <!-- ───────── Shared section frame ───────── -->
 
-<!-- ───────── 1 Work ───────── -->
-<div class="page">
-<section class="sec" id="work" aria-labelledby="work-h">
-  <div class="sec-head"><span class="no">1</span><h2 id="work-h">Work</h2></div>
-  <div class="sec-body">
-    <p class="label" style="margin-bottom:18px">Device options · Selected work</p>
-    <p class="legend" aria-label="Status key"><span class="status done">Completed</span><span class="status progress">In progress</span><span class="status research">Research</span><span class="status learning">Learning / experiment</span></p>
-    <details class="proj">
-      <summary class="dev">
-        <span class="pn">YP-IER<small>Option 01</small></span>
-        <span class="info"><h3>Internet Entity Recognition</h3><span class="desc">Entity recognition and resolution beyond conventional names: aliases, handles, noisy text, and entities the model has never seen.</span><span class="tag">NLP</span><span class="tag">Research</span><span class="tag">Entity linking</span><span class="more" aria-hidden="true"></span></span>
-        <span class="status research">Research</span>
-      </summary>
-      <div class="detail">
-        <div class="bit"><h4>Overview</h4><p>IERR explores how to recognise informal mentions online and resolve them into structured entities, with evidence and uncertainty made explicit.</p></div>
-        <div class="bit"><h4>Problem statement</h4><p>People use handles, nicknames, aliases and misspellings, and many references only make sense in context. Clean datasets rarely look like that.</p></div>
-        <div class="bit"><h4>Progress and results</h4><p>Research is ongoing. No results are published yet.</p></div>
-        <div class="bit"><h4>Go deeper</h4><a class="text-link" href="#research">Questions, pipeline and phases →</a><br><a class="text-link" href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
-      </div>
-    </details>
-    <details class="proj">
-      <summary class="dev">
-        <span class="pn">YP-GPU<small>Option 02</small></span>
-        <span class="info"><h3>GPU Computing</h3><span class="desc">Learning parallel computing from the kernel up, and how a workload maps onto GPU hardware.</span><span class="tag">CUDA</span><span class="tag">C++</span><span class="tag">Parallelism</span><span class="more" aria-hidden="true"></span></span>
-        <span class="status learning">Learning</span>
-      </summary>
-      <div class="detail">
-        <div class="bit"><h4>Overview</h4><p>A learning track, not a finished project: writing CUDA kernels and understanding the hardware that runs them.</p></div>
-        <div class="bit"><h4>Questions I am chasing</h4><ul><li>How does a workload map onto GPU hardware?</li><li>What makes a problem worth running in parallel?</li></ul></div>
-        <div class="bit"><h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
-      </div>
-    </details>
-    <details class="proj">
-      <summary class="dev">
-        <span class="pn">YP-EDGE<small>Option 03</small></span>
-        <span class="info"><h3>Edge Vision Systems</h3><span class="desc">A distributed vision experiment. A Raspberry Pi runs YOLO inference on a network camera stream, and a small microcontroller carries out the response.</span><span class="tag">YOLO</span><span class="tag">Raspberry Pi</span><span class="tag">Computer vision</span><span class="more" aria-hidden="true"></span></span>
-        <span class="status learning">Experiment</span>
-      </summary>
-      <div class="detail">
-        <div class="bit"><h4>Overview</h4><p>An experiment in splitting seeing, deciding and acting across three small devices.</p></div>
-        <div class="bit"><h4>Problem statement</h4><p>How can something a camera sees turn into a response in the physical world, with inference running on modest hardware?</p></div>
-        <div class="bit wide"><h4>Architecture</h4><figure class="flow"><ol>
-        <li><b>Network camera</b><span>Video stream over the network</span></li>
-        <li><b>Raspberry Pi</b><span>Inference server running YOLO</span></li>
-        <li><b>Microcontroller</b><span>Receives the result and triggers the response</span></li>
-        <li><b>Physical world</b><span>Where the response happens</span></li>
-      </ol><figcaption>Figure 1. Four stages, three devices.</figcaption></figure></div>
-        <div class="bit"><h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
-      </div>
-    </details>
-    <details class="proj">
-      <summary class="dev">
-        <span class="pn">YP-EMB<small>Option 04</small></span>
-        <span class="info"><h3>Embedded Experiments</h3><span class="desc">Working close to the hardware: microcontrollers, sensor interfaces, communication protocols, and systems that touch the physical world.</span><span class="tag">IoT</span><span class="tag">Electronics</span><span class="tag">Firmware</span><span class="more" aria-hidden="true"></span></span>
-        <span class="status learning">Experimenting</span>
-      </summary>
-      <div class="detail">
-        <div class="bit"><h4>Overview</h4><p>Small, hands-on experiments with how software reads from and acts on the physical world.</p></div>
-        <div class="bit"><h4>Areas</h4><ul><li>Microcontrollers</li><li>Sensor interfaces</li><li>Communication protocols</li></ul></div>
-        <div class="bit"><h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
-      </div>
-    </details>
-    <!-- To add to any entry, inside its .detail:
+    <!-- ───────── 1 Work ───────── -->
+    <div class="page">
+      <section class="sec" id="work" aria-labelledby="work-h">
+        <div class="sec-head"><span class="no">1</span>
+          <h2 id="work-h">Work</h2>
+        </div>
+        <div class="sec-body">
+          <p class="label" style="margin-bottom:18px">Device options · Selected work</p>
+          <p class="legend" aria-label="Status key"><span class="status done">Completed</span><span
+              class="status progress">In progress</span><span class="status research">Research</span><span
+              class="status learning">Learning / experiment</span></p>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-IER<small>Option 01</small></span>
+              <span class="info">
+                <h3>Internet Entity Recognition</h3><span class="desc">Entity recognition and resolution beyond
+                  conventional names: aliases, handles, noisy text, and entities the model has never seen.</span><span
+                  class="tag">NLP</span><span class="tag">Research</span><span class="tag">Entity linking</span><span
+                  class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status research">Research</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>IERR explores how to recognise informal mentions online and resolve them into structured entities,
+                  with evidence and uncertainty made explicit.</p>
+              </div>
+              <div class="bit">
+                <h4>Problem statement</h4>
+                <p>People use handles, nicknames, aliases and misspellings, and many references only make sense in
+                  context. Clean datasets rarely look like that.</p>
+              </div>
+              <div class="bit">
+                <h4>Progress and results</h4>
+                <p>Research is ongoing. No results are published yet.</p>
+              </div>
+              <div class="bit">
+                <h4>Go deeper</h4><a class="text-link" href="#research">Questions, pipeline and phases →</a><br><a
+                  class="text-link" href="https://github.com/YugantPuri" target="_blank"
+                  rel="noopener noreferrer">GitHub profile ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-GPU<small>Option 02</small></span>
+              <span class="info">
+                <h3>GPU Computing</h3><span class="desc">Learning parallel computing from the kernel up, and how a
+                  workload maps onto GPU hardware.</span><span class="tag">CUDA</span><span class="tag">C++</span><span
+                  class="tag">Parallelism</span><span class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status learning">Learning</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>A learning track, not a finished project: writing CUDA kernels and understanding the hardware that
+                  runs them.</p>
+              </div>
+              <div class="bit">
+                <h4>Questions I am chasing</h4>
+                <ul>
+                  <li>How does a workload map onto GPU hardware?</li>
+                  <li>What makes a problem worth running in parallel?</li>
+                </ul>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank"
+                  rel="noopener noreferrer">GitHub profile ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-EDGE<small>Option 03</small></span>
+              <span class="info">
+                <h3>Edge Vision Systems</h3><span class="desc">A distributed vision experiment. A Raspberry Pi runs YOLO
+                  inference on a network camera stream, and a small microcontroller carries out the
+                  response.</span><span class="tag">YOLO</span><span class="tag">Raspberry Pi</span><span
+                  class="tag">Computer vision</span><span class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status learning">Experiment</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>An experiment in splitting seeing, deciding and acting across three small devices.</p>
+              </div>
+              <div class="bit">
+                <h4>Problem statement</h4>
+                <p>How can something a camera sees turn into a response in the physical world, with inference running on
+                  modest hardware?</p>
+              </div>
+              <div class="bit wide">
+                <h4>Architecture</h4>
+                <figure class="flow">
+                  <ol>
+                    <li><b>Network camera</b><span>Video stream over the network</span></li>
+                    <li><b>Raspberry Pi</b><span>Inference server running YOLO</span></li>
+                    <li><b>Microcontroller</b><span>Receives the result and triggers the response</span></li>
+                    <li><b>Physical world</b><span>Where the response happens</span></li>
+                  </ol>
+                  <figcaption>Figure 1. Four stages, three devices.</figcaption>
+                </figure>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank"
+                  rel="noopener noreferrer">GitHub profile ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-EMB<small>Option 04</small></span>
+              <span class="info">
+                <h3>Embedded Experiments</h3><span class="desc">Working close to the hardware: microcontrollers, sensor
+                  interfaces, communication protocols, and systems that touch the physical world.</span><span
+                  class="tag">IoT</span><span class="tag">Electronics</span><span class="tag">Firmware</span><span
+                  class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status learning">Experimenting</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>Small, hands-on experiments with how software reads from and acts on the physical world.</p>
+              </div>
+              <div class="bit">
+                <h4>Areas</h4>
+                <ul>
+                  <li>Microcontrollers</li>
+                  <li>Sensor interfaces</li>
+                  <li>Communication protocols</li>
+                </ul>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank"
+                  rel="noopener noreferrer">GitHub profile ↗</a>
+              </div>
+            </div>
+          </details>
+          <!-- To add to any entry, inside its .detail:
     <div class="bit wide"><h4>Screenshots / results</h4><img src="shots/name.png" alt="What it shows" loading="lazy"></div>
     <div class="bit"><h4>Development progress</h4><ul><li>What is done</li><li>What is next</li></ul></div>
     -->
-  </div>
-</section>
-</div>
-
-<!-- ───────── 2 Research ───────── -->
-<div class="page">
-<section class="sec" id="research" aria-labelledby="rs-h">
-  <div class="sec-head"><span class="no">2</span><h2 id="rs-h">Lab</h2></div>
-  <div class="sec-body">
-    <p class="label" style="margin-bottom:16px">Ongoing research · IERR</p>
-    <p class="rs-title">Names are easy.<em>Identity is not.</em></p>
-    <div class="rs-grid">
-      <div>
-        <p class="lead" style="font-size:18px">Online identity rarely follows neat datasets. People use handles, nicknames, aliases and misspellings, and many references only make sense in context.</p>
-        <p class="lead" style="font-size:18px">IERR explores how to recognise those mentions and resolve them into useful, structured entities, with the evidence and the uncertainty made explicit.</p>
-        <a class="text-link" href="mailto:yugant21puri@gmail.com?subject=IERR%20research">Discuss the research <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure>
-        <div class="res" role="table" aria-label="Illustrative resolution outcomes">
-          <div class="res-h" role="row"><span role="columnheader">Mention in the wild</span><span role="columnheader">What the system owes you</span></div>
-          <div class="res-r" role="row"><div role="cell">"@handle_with_no_name"</div><div role="cell"><b>Resolved.</b><small>Entity, plus the evidence behind it.</small></div></div>
-          <div class="res-r" role="row"><div role="cell">"the usual nickname"</div><div role="cell"><b>Ambiguous.</b><small>Candidates kept, not collapsed to one.</small></div></div>
-          <div class="res-r" role="row"><div role="cell">"a name no dataset has seen"</div><div role="cell"><b>Unseen.</b><small>Flagged as new, not forced into a known one.</small></div></div>
         </div>
-        <figcaption>Figure 2. Illustrative behaviour. The examples are made up and the principle is the research question.</figcaption>
-      </figure>
+      </section>
     </div>
-    <!-- Update progress by changing data-state: "done", "now" or "next" (and the word beside it) -->
-    <div class="panel">
-      <div class="panel-head"><span><b>YP-IER / IERR</b> Active research</span><span class="count"><span id="phase-no">01</span> / 04</span></div>
-      <ol class="phases">
-        <li data-state="now"><b>Problem definition</b><span>In progress</span></li>
-        <li data-state="next"><b>Literature review</b><span>Upcoming</span></li>
-        <li data-state="next"><b>Dataset and annotation</b><span>Upcoming</span></li>
-        <li data-state="next"><b>Experiments and evaluation</b><span>Upcoming</span></li>
-      </ol>
-    </div>
-    <div class="rq">
-      <div class="bit"><h4>Research questions</h4><ol>
-        <li>How can mentions such as handles, nicknames and misspellings be recognised in noisy text?</li>
-        <li>When the evidence is ambiguous, how should several candidates be kept and compared?</li>
-        <li>How can a system tell that an entity is new, without forcing it into a known one?</li>
-      </ol></div>
-      <figure class="bit flow"><h4>Intended pipeline</h4><ol>
-        <li><b>Text</b><span>Noisy, informal, in context</span></li>
-        <li><b>Detect</b><span>Find the mentions</span></li>
-        <li><b>Candidates</b><span>Gather possible entities</span></li>
-        <li><b>Resolve</b><span>Resolved, ambiguous or unseen, with evidence</span></li>
-      </ol><figcaption>Figure 3. A design sketch, not a finished system.</figcaption></figure>
-    </div>
-    <!-- When you have them:
+
+    <!-- ───────── 2 Research ───────── -->
+    <div class="page">
+      <section class="sec" id="research" aria-labelledby="rs-h">
+        <div class="sec-head"><span class="no">2</span>
+          <h2 id="rs-h">Lab</h2>
+        </div>
+        <div class="sec-body">
+          <p class="label" style="margin-bottom:16px">Ongoing research · IERR</p>
+          <p class="rs-title">Names are easy.<em>Identity is not.</em></p>
+          <div class="rs-grid">
+            <div>
+              <p class="lead" style="font-size:18px">Online identity rarely follows neat datasets. People use handles,
+                nicknames, aliases and misspellings, and many references only make sense in context.</p>
+              <p class="lead" style="font-size:18px">IERR explores how to recognise those mentions and resolve them into
+                useful, structured entities, with the evidence and the uncertainty made explicit.</p>
+              <a class="text-link" href="mailto:yugant21puri@gmail.com?subject=IERR%20research">Discuss the research
+                <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure>
+              <div class="res" role="table" aria-label="Illustrative resolution outcomes">
+                <div class="res-h" role="row"><span role="columnheader">Mention in the wild</span><span
+                    role="columnheader">What the system owes you</span></div>
+                <div class="res-r" role="row">
+                  <div role="cell">"@handle_with_no_name"</div>
+                  <div role="cell"><b>Resolved.</b><small>Entity, plus the evidence behind it.</small></div>
+                </div>
+                <div class="res-r" role="row">
+                  <div role="cell">"the usual nickname"</div>
+                  <div role="cell"><b>Ambiguous.</b><small>Candidates kept, not collapsed to one.</small></div>
+                </div>
+                <div class="res-r" role="row">
+                  <div role="cell">"a name no dataset has seen"</div>
+                  <div role="cell"><b>Unseen.</b><small>Flagged as new, not forced into a known one.</small></div>
+                </div>
+              </div>
+              <figcaption>Figure 2. Illustrative behaviour. The examples are made up and the principle is the research
+                question.</figcaption>
+            </figure>
+          </div>
+          <!-- Update progress by changing data-state: "done", "now" or "next" (and the word beside it) -->
+          <div class="panel">
+            <div class="panel-head"><span><b>YP-IER / IERR</b> Active research</span><span class="count"><span
+                  id="phase-no">01</span> / 04</span></div>
+            <ol class="phases">
+              <li data-state="now"><b>Problem definition</b><span>In progress</span></li>
+              <li data-state="next"><b>Literature review</b><span>Upcoming</span></li>
+              <li data-state="next"><b>Dataset and annotation</b><span>Upcoming</span></li>
+              <li data-state="next"><b>Experiments and evaluation</b><span>Upcoming</span></li>
+            </ol>
+          </div>
+          <div class="rq">
+            <div class="bit">
+              <h4>Research questions</h4>
+              <ol>
+                <li>How can mentions such as handles, nicknames and misspellings be recognised in noisy text?</li>
+                <li>When the evidence is ambiguous, how should several candidates be kept and compared?</li>
+                <li>How can a system tell that an entity is new, without forcing it into a known one?</li>
+              </ol>
+            </div>
+            <figure class="bit flow">
+              <h4>Intended pipeline</h4>
+              <ol>
+                <li><b>Text</b><span>Noisy, informal, in context</span></li>
+                <li><b>Detect</b><span>Find the mentions</span></li>
+                <li><b>Candidates</b><span>Gather possible entities</span></li>
+                <li><b>Resolve</b><span>Resolved, ambiguous or unseen, with evidence</span></li>
+              </ol>
+              <figcaption>Figure 3. A design sketch, not a finished system.</figcaption>
+            </figure>
+          </div>
+          <!-- When you have them:
     <div class="bit"><h4>Selected references</h4><ul><li><a href="URL">Paper title</a>, authors, year</li></ul></div>
     <div class="bit"><h4>Experiment log</h4><ul><li>Date: what was tried, what happened</li></ul></div>
     <a class="text-link" href="URL">Research documentation ↗</a>
     -->
-  </div>
-</section>
-</div>
-
-<!-- ───────── 3 Stack ───────── -->
-<div class="page">
-<section class="sec" id="stack" aria-labelledby="st-h">
-  <div class="sec-head"><span class="no">3</span><h2 id="st-h">Stack</h2></div>
-  <div class="sec-body">
-    <p class="label" style="margin-bottom:22px">Technical constellation · Hover, tap or tab to trace connections</p>
-    <div class="sky">
-      <svg viewBox="0 0 1000 460" preserveAspectRatio="none" aria-hidden="true"><line data-a="cpp" data-b="cuda" x1="80" y1="46" x2="310" y2="46"/><line data-a="cuda" data-b="gpu" x1="310" y1="46" x2="570" y2="46"/><line data-a="gpu" data-b="par" x1="570" y1="46" x2="860" y2="46"/><line data-a="py" data-b="ml" x1="80" y1="170" x2="330" y2="170"/><line data-a="ml" data-b="nlp" x1="330" y1="170" x2="620" y2="170"/><line data-a="ml" data-b="cv" x1="330" y1="170" x2="860" y2="304"/><line data-a="nlp" data-b="el" x1="620" y1="170" x2="880" y2="170"/><line data-a="pi" data-b="linux" x1="100" y1="304" x2="340" y2="304"/><line data-a="pi" data-b="emb" x1="100" y1="304" x2="450" y2="423"/><line data-a="linux" data-b="edge" x1="340" y1="304" x2="600" y2="304"/><line data-a="cv" data-b="edge" x1="860" y1="304" x2="600" y2="304"/><line data-a="mcu" data-b="emb" x1="140" y1="423" x2="450" y2="423"/><line data-a="emb" data-b="proto" x1="450" y1="423" x2="800" y2="423"/></svg>
-        <button type="button" data-id="cpp" data-note="Systems and parallelism." style="--x:8%;--y:10%">C / C++</button>
-        <button type="button" data-id="cuda" data-note="Kernels, from the ground up." style="--x:31%;--y:10%">CUDA</button>
-        <button type="button" data-id="gpu" data-note="How a workload maps onto the hardware." style="--x:57%;--y:10%">GPU architecture</button>
-        <button type="button" data-id="par" data-note="Splitting work so it runs at once." style="--x:86%;--y:10%">Parallel computing</button>
-        <button type="button" data-id="py" data-note="Data-driven applications and the glue between the rest." style="--x:8%;--y:37%">Python</button>
-        <button type="button" data-id="ml" data-note="Models and how they behave." style="--x:33%;--y:37%">Machine learning</button>
-        <button type="button" data-id="nlp" data-note="Working with language." style="--x:62%;--y:37%">NLP</button>
-        <button type="button" data-id="el" data-note="The core of the IERR research." style="--x:88%;--y:37%">Entity linking</button>
-        <button type="button" data-id="pi" data-note="The inference server." style="--x:10%;--y:66%">Raspberry Pi</button>
-        <button type="button" data-id="linux" data-note="What the Pi runs on." style="--x:34%;--y:66%">Linux</button>
-        <button type="button" data-id="edge" data-note="Running models next to the camera." style="--x:60%;--y:66%">Edge inference</button>
-        <button type="button" data-id="cv" data-note="YOLO on the edge." style="--x:86%;--y:66%">Computer vision</button>
-        <button type="button" data-id="mcu" data-note="Small chips that carry out the response." style="--x:14%;--y:92%">Microcontrollers</button>
-        <button type="button" data-id="emb" data-note="Software that touches the physical world." style="--x:45%;--y:92%">Embedded systems</button>
-        <button type="button" data-id="proto" data-note="How sensors and devices talk." style="--x:80%;--y:92%">Communication protocols</button>
+        </div>
+      </section>
     </div>
-    <p class="readout" aria-live="polite">Pick a technology to see what it connects to.</p>
-  </div>
-</section>
-</div>
 
-<!-- ───────── 4 About ───────── -->
-<div class="page">
-<section class="sec" id="about" aria-labelledby="ab-h">
-  <div class="sec-head"><span class="no">4</span><h2 id="ab-h">About</h2></div>
-  <div class="sec-body">
-    <p class="label" style="margin-bottom:20px">Application information</p>
-    <p class="quote">I like understanding a system <em>all the way down</em>, from the idea to the implementation to the hardware it runs on.</p>
-    <div class="ab-grid">
-      <div>
-        <p class="lead" style="font-size:18px">I joined the Institute of Engineering, Pulchowk Campus in November 2024 and I'm studying Computer Engineering there. My interests move between software, machine learning and electronics, usually wherever there is something difficult and interesting to figure out.</p>
-        <p class="lead" style="font-size:18px">I'm still learning, experimenting and refining what I want to build. This site is a snapshot of that process, not a finished list.</p>
-        <p class="pen ab-note"><svg viewBox="0 0 38 30" aria-hidden="true"><path d="M34 4C20 4 8 12 5 25M5 25L3 16M5 25L13 22"/></svg>work in progress, like everything good</p>
-      </div>
-      <div class="facts">
-        <div class="fact"><span>Based in</span><strong>Kathmandu, Nepal</strong></div>
-        <div class="fact"><span>Studying since Nov 2024</span><strong>Computer Engineering</strong></div>
-        <div class="fact"><span>Interested in</span><strong>Intelligent systems</strong></div>
-        <div class="fact"><span>Approach</span><strong>Learn by building</strong></div>
-      </div>
+    <!-- ───────── 3 Stack ───────── -->
+    <div class="page">
+      <section class="sec" id="stack" aria-labelledby="st-h">
+        <div class="sec-head"><span class="no">3</span>
+          <h2 id="st-h">Stack</h2>
+        </div>
+        <div class="sec-body">
+            <p class="label" style="margin-bottom:14px">Technical constellation · Plate YP-MAP-03 · Hover, tap or tab to
+              trace</p>
+            <div class="sky-toolbar">
+              <div class="sky-filters" role="group" aria-label="Filter constellation by project">
+                <button type="button" class="sky-filter on" data-project="all" aria-pressed="true">All
+                  <span>15</span></button>
+                <button type="button" class="sky-filter" data-project="YP-IER" aria-pressed="false">YP-IER</button>
+                <button type="button" class="sky-filter" data-project="YP-GPU" aria-pressed="false">YP-GPU</button>
+                <button type="button" class="sky-filter" data-project="YP-EDGE" aria-pressed="false">YP-EDGE</button>
+                <button type="button" class="sky-filter" data-project="YP-EMB" aria-pressed="false">YP-EMB</button>
+              </div>
+              <span class="sky-coords" id="sky-coords" aria-hidden="true">15 STARS · 19 LINKS</span>
+            </div>
+            <div class="sky" role="region" aria-label="Interactive technology constellation">
+              <canvas class="sky-field" aria-hidden="true"></canvas>
+              <svg class="sky-map" viewBox="0 0 1000 540" aria-hidden="true"></svg>
+              <button type="button" class="star" data-id="cpp"
+                data-note="Systems and parallelism, down to the bare metal.">C / C++</button>
+              <button type="button" class="star" data-id="cuda" data-note="Kernels, from the ground up.">CUDA</button>
+              <button type="button" class="star" data-id="gpu" data-note="How a workload maps onto the hardware.">GPU
+                architecture</button>
+              <button type="button" class="star" data-id="par" data-note="Splitting work so it runs at once.">Parallel
+                computing</button>
+              <button type="button" class="star" data-id="py"
+                data-note="Data-driven applications and the glue between the rest.">Python</button>
+              <button type="button" class="star" data-id="ml" data-note="Models and how they behave.">Machine
+                learning</button>
+              <button type="button" class="star" data-id="nlp"
+                data-note="Working with noisy, informal language.">NLP</button>
+              <button type="button" class="star" data-id="el"
+                data-note="Resolving mentions into structured identity — the core of IERR.">Entity linking</button>
+              <button type="button" class="star" data-id="pi"
+                data-note="The inference server on modest hardware.">Raspberry Pi</button>
+              <button type="button" class="star" data-id="linux" data-note="What the Pi runs on.">Linux</button>
+              <button type="button" class="star" data-id="edge" data-note="Running models next to the camera.">Edge
+                inference</button>
+              <button type="button" class="star" data-id="cv" data-note="YOLO on the edge.">Computer vision</button>
+              <button type="button" class="star" data-id="mcu"
+                data-note="Small chips that carry out the physical response.">Microcontrollers</button>
+              <button type="button" class="star" data-id="emb"
+                data-note="Software that touches the physical world.">Embedded systems</button>
+              <button type="button" class="star" data-id="proto" data-note="How sensors and devices talk.">Communication
+                protocols</button>
+              <p class="pen sky-note" aria-hidden="true">everything meets the hardware</p>
+            </div>
+            <div class="readout" id="sky-readout" aria-live="polite">
+              <div class="readout-meta">
+                <span class="readout-code" id="ro-code">MAP OVERVIEW</span>
+                <span class="readout-pos" id="ro-pos">FOUR CLUSTERS · 15 NODES</span>
+              </div>
+              <div class="readout-main">
+                <strong class="readout-title" id="ro-title">Pick a star to trace its connections.</strong>
+                <p class="readout-note" id="ro-note">Larger ringed nodes are primary bridges across the stack. Filter by
+                  a part number above to isolate a project trace.</p>
+              </div>
+              <div class="readout-links" id="ro-links" hidden></div>
+            </div>
+          </div>
+      </section>
     </div>
-    <div class="edu">
-      <p class="label">Qualification history · years in Bikram Sambat</p>
-      <div class="scroll"><table class="rev edu">
-        <thead><tr><th scope="col">Level</th><th scope="col">Institution</th><th scope="col">GPA</th><th scope="col">Year</th></tr></thead>
-        <tbody>
-          <tr><td>BCT</td><td><strong>Computer Engineering</strong>, Institute of Engineering, Pulchowk Campus<small>Joined November 2024</small></td><td>–</td><td>Ongoing</td></tr>
-          <tr><td>NEB +2</td><td>National School of Sciences</td><td>3.92</td><td>2081</td></tr>
-          <tr><td>SEE</td><td>Angels' Heart Secondary School</td><td>3.90</td><td>2078</td></tr>
-        </tbody>
-      </table></div>
-    </div>
-    <div class="trio">
-      <div><p class="label" style="padding-bottom:10px;border-bottom:1.5px solid var(--ink);margin-bottom:14px">Outside the lab</p><span class="tag">Reading</span><span class="tag">Designing</span><span class="tag">Gaming</span><span class="tag">Traveling</span><span class="tag">Volunteering</span></div>
-      <div><p class="label" style="padding-bottom:10px;border-bottom:1.5px solid var(--ink);margin-bottom:14px">Languages</p><span class="tag">Nepali</span><span class="tag">English</span><span class="tag">Hindi</span><span class="tag">Spanish</span></div>
-    </div>
-  </div>
-</section>
-</div>
 
-<!-- ───────── 5 Revisions ───────── -->
-<!-- ───────── 8 Contact ───────── -->
-<div class="page">
-<section class="sec" id="contact" aria-labelledby="ct-h">
-  <div class="sec-head"><span class="no">5</span><h2 id="ct-h">Mail</h2></div>
-  <div class="sec-body">
-    <p class="label" style="margin-bottom:20px">Samples and ordering · Have an interesting problem?</p>
-    <h3 class="ct-big" id="ct-h2">Let's make <span class="o">something matter.</span></h3>
-    <a class="mail" href="mailto:yugant21puri@gmail.com">yugant21puri@gmail.com</a>
-    <p class="phone"><span class="label">Phone</span> <a href="tel:+9779841529113">+977 9841529113</a></p>
-    <div class="ct-row">
-      <p>I'm looking for an entry-level position where I can keep learning and contribute properly. Collaborations, research conversations and a good exchange of ideas are welcome too.</p>
-      <div class="links"><a href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/yugantpuri/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+    <!-- ───────── 4 About ───────── -->
+    <div class="page">
+      <section class="sec" id="about" aria-labelledby="ab-h">
+        <div class="sec-head"><span class="no">4</span>
+          <h2 id="ab-h">About</h2>
+        </div>
+        <div class="sec-body">
+          <p class="label" style="margin-bottom:20px">Application information</p>
+          <p class="quote">I like understanding a system <em>all the way down</em>, from the idea to the implementation
+            to the hardware it runs on.</p>
+          <div class="ab-grid">
+            <div>
+              <p class="lead" style="font-size:18px">I joined the Institute of Engineering, Pulchowk Campus in November
+                2024 and I'm studying Computer Engineering there. My interests move between software, machine learning
+                and electronics, usually wherever there is something difficult and interesting to figure out.</p>
+              <p class="lead" style="font-size:18px">I'm still learning, experimenting and refining what I want to
+                build. This site is a snapshot of that process, not a finished list.</p>
+              <p class="pen ab-note"><svg viewBox="0 0 38 30" aria-hidden="true">
+                  <path d="M34 4C20 4 8 12 5 25M5 25L3 16M5 25L13 22" />
+                </svg>work in progress, like everything good</p>
+            </div>
+            <div class="facts">
+              <div class="fact"><span>Based in</span><strong>Kathmandu, Nepal</strong></div>
+              <div class="fact"><span>Studying since Nov 2024</span><strong>Computer Engineering</strong></div>
+              <div class="fact"><span>Interested in</span><strong>Intelligent systems</strong></div>
+              <div class="fact"><span>Approach</span><strong>Learn by building</strong></div>
+            </div>
+          </div>
+          <div class="edu">
+            <p class="label">Qualification history · years in Bikram Sambat</p>
+            <div class="scroll">
+              <table class="rev edu">
+                <thead>
+                  <tr>
+                    <th scope="col">Level</th>
+                    <th scope="col">Institution</th>
+                    <th scope="col">GPA</th>
+                    <th scope="col">Year</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>BCT</td>
+                    <td><strong>Computer Engineering</strong>, Institute of Engineering, Pulchowk Campus<small>Joined
+                        November 2024</small></td>
+                    <td>–</td>
+                    <td>Ongoing</td>
+                  </tr>
+                  <tr>
+                    <td>NEB +2</td>
+                    <td>National School of Sciences</td>
+                    <td>3.92</td>
+                    <td>2081</td>
+                  </tr>
+                  <tr>
+                    <td>SEE</td>
+                    <td>Angels' Heart Secondary School</td>
+                    <td>3.90</td>
+                    <td>2078</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="trio">
+            <div>
+              <p class="label" style="padding-bottom:10px;border-bottom:1.5px solid var(--ink);margin-bottom:14px">
+                Outside the lab</p><span class="tag">Reading</span><span class="tag">Designing</span><span
+                class="tag">Gaming</span><span class="tag">Traveling</span><span class="tag">Volunteering</span>
+            </div>
+            <div>
+              <p class="label" style="padding-bottom:10px;border-bottom:1.5px solid var(--ink);margin-bottom:14px">
+                Languages</p><span class="tag">Nepali</span><span class="tag">English</span><span
+                class="tag">Hindi</span><span class="tag">Spanish</span>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
-  </div>
-</section>
-</div>
 
-</main>
+    <!-- ───────── 5 Revisions ───────── -->
+    <!-- ───────── 8 Contact ───────── -->
+    <div class="page">
+      <section class="sec" id="contact" aria-labelledby="ct-h">
+        <div class="sec-head"><span class="no">5</span>
+          <h2 id="ct-h">Mail</h2>
+        </div>
+        <div class="sec-body">
+          <p class="label" style="margin-bottom:20px">Samples and ordering · Have an interesting problem?</p>
+          <h3 class="ct-big" id="ct-h2">Let's make <span class="o">something matter.</span></h3>
+          <a class="mail" href="mailto:yugant21puri@gmail.com">yugant21puri@gmail.com</a>
+          <p class="phone"><span class="label">Phone</span> <a href="tel:+9779841529113">+977 9841529113</a></p>
+          <div class="ct-row">
+            <p>I'm looking for an entry-level position where I can keep learning and contribute properly.
+              Collaborations, research conversations and a good exchange of ideas are welcome too.</p>
+            <div class="links"><a href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub
+                ↗</a><a href="https://www.linkedin.com/in/yugantpuri/" target="_blank"
+                rel="noopener noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+          </div>
+        </div>
+      </section>
+    </div>
 
-<!-- ───────── Footer notice ───────── -->
-<footer class="notice">
-  <div class="page">
-    <b>Important notice</b>
-    <p>© 2026 Yugant Puri. Yugant reserves the right to change, improve or abandon any project on this page in pursuit of something more interesting. This site is HTML, CSS and a little JavaScript. It sets no cookies. Printing it is supported, since a datasheet should print.</p>
-  </div>
-</footer>
-<script src="cursor.js"></script>
-<script src="main.js"></script>
-<script src="terminal.js"></script>
+  </main>
+
+  <!-- ───────── Footer notice ───────── -->
+  <footer class="notice">
+    <div class="page">
+      <b>Important notice</b>
+      <p>© 2026 Yugant Puri. Yugant reserves the right to change, improve or abandon any project on this page in pursuit
+        of something more interesting. This site is HTML, CSS and a little JavaScript. It sets no cookies. Printing it
+        is supported, since a datasheet should print.</p>
+    </div>
+  </footer>
+  <script src="cursor.js"></script>
+  <script src="main.js"></script>
+  <script src="terminal.js"></script>
 </body>
+
 </html>
