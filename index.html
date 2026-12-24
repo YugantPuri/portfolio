@@ -4,16 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yugant Puri portfolio</title>
-  <meta name="claude:search"
-    content="Personal portfolio of Yugant Puri, a computer engineering student in Kathmandu, written as an electronics component datasheet with expandable project entries, a research progress panel and a technical constellation. Black ink on white paper with a light and dark switch and a fluid cursor. Built with HTML, CSS and JavaScript.">
+  <title>Yugant Puri</title>
   <meta name="description"
     content="Yugant Puri, computer engineering student. Entity recognition research, GPU computing, edge vision and embedded systems.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=DM+Mono:wght@400;500&family=Reenie+Beanie&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap"
-    rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 256x256">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -322,64 +316,53 @@
           <h2 id="st-h">Stack</h2>
         </div>
         <div class="sec-body">
-            <p class="label" style="margin-bottom:14px">Technical constellation · Plate YP-MAP-03 · Hover, tap or tab to
-              trace</p>
-            <div class="sky-toolbar">
-              <div class="sky-filters" role="group" aria-label="Filter constellation by project">
-                <button type="button" class="sky-filter on" data-project="all" aria-pressed="true">All
-                  <span>15</span></button>
-                <button type="button" class="sky-filter" data-project="YP-IER" aria-pressed="false">YP-IER</button>
-                <button type="button" class="sky-filter" data-project="YP-GPU" aria-pressed="false">YP-GPU</button>
-                <button type="button" class="sky-filter" data-project="YP-EDGE" aria-pressed="false">YP-EDGE</button>
-                <button type="button" class="sky-filter" data-project="YP-EMB" aria-pressed="false">YP-EMB</button>
-              </div>
-              <span class="sky-coords" id="sky-coords" aria-hidden="true">15 STARS · 19 LINKS</span>
-            </div>
-            <div class="sky" role="region" aria-label="Interactive technology constellation">
-              <canvas class="sky-field" aria-hidden="true"></canvas>
-              <svg class="sky-map" viewBox="0 0 1000 540" aria-hidden="true"></svg>
-              <button type="button" class="star" data-id="cpp"
-                data-note="Systems and parallelism, down to the bare metal.">C / C++</button>
-              <button type="button" class="star" data-id="cuda" data-note="Kernels, from the ground up.">CUDA</button>
-              <button type="button" class="star" data-id="gpu" data-note="How a workload maps onto the hardware.">GPU
-                architecture</button>
-              <button type="button" class="star" data-id="par" data-note="Splitting work so it runs at once.">Parallel
-                computing</button>
-              <button type="button" class="star" data-id="py"
-                data-note="Data-driven applications and the glue between the rest.">Python</button>
-              <button type="button" class="star" data-id="ml" data-note="Models and how they behave.">Machine
-                learning</button>
-              <button type="button" class="star" data-id="nlp"
-                data-note="Working with noisy, informal language.">NLP</button>
-              <button type="button" class="star" data-id="el"
-                data-note="Resolving mentions into structured identity — the core of IERR.">Entity linking</button>
-              <button type="button" class="star" data-id="pi"
-                data-note="The inference server on modest hardware.">Raspberry Pi</button>
-              <button type="button" class="star" data-id="linux" data-note="What the Pi runs on.">Linux</button>
-              <button type="button" class="star" data-id="edge" data-note="Running models next to the camera.">Edge
-                inference</button>
-              <button type="button" class="star" data-id="cv" data-note="YOLO on the edge.">Computer vision</button>
-              <button type="button" class="star" data-id="mcu"
-                data-note="Small chips that carry out the physical response.">Microcontrollers</button>
-              <button type="button" class="star" data-id="emb"
-                data-note="Software that touches the physical world.">Embedded systems</button>
-              <button type="button" class="star" data-id="proto" data-note="How sensors and devices talk.">Communication
-                protocols</button>
-              <p class="pen sky-note" aria-hidden="true">everything meets the hardware</p>
-            </div>
-            <div class="readout" id="sky-readout" aria-live="polite">
-              <div class="readout-meta">
-                <span class="readout-code" id="ro-code">MAP OVERVIEW</span>
-                <span class="readout-pos" id="ro-pos">FOUR CLUSTERS · 15 NODES</span>
-              </div>
-              <div class="readout-main">
-                <strong class="readout-title" id="ro-title">Pick a star to trace its connections.</strong>
-                <p class="readout-note" id="ro-note">Larger ringed nodes are primary bridges across the stack. Filter by
-                  a part number above to isolate a project trace.</p>
-              </div>
-              <div class="readout-links" id="ro-links" hidden></div>
-            </div>
+          <p class="label" style="margin-bottom:14px">Technical constellation · Hover, tap or tab to trace</p>
+          <div class="sky-filters" role="group" aria-label="Filter constellation by project">
+            <button type="button" class="sky-filter on" data-project="all" aria-pressed="true">All</button>
+            <button type="button" class="sky-filter" data-project="YP-IER" aria-pressed="false">YP-IER</button>
+            <button type="button" class="sky-filter" data-project="YP-GPU" aria-pressed="false">YP-GPU</button>
+            <button type="button" class="sky-filter" data-project="YP-EDGE" aria-pressed="false">YP-EDGE</button>
+            <button type="button" class="sky-filter" data-project="YP-EMB" aria-pressed="false">YP-EMB</button>
           </div>
+          <div class="sky" role="region" aria-label="Interactive technology constellation">
+            <canvas class="sky-field" aria-hidden="true"></canvas>
+            <svg class="sky-map" viewBox="0 0 1000 540" aria-hidden="true"></svg>
+            <button type="button" class="star" data-id="cpp"
+              data-note="Systems and parallelism, down to the bare metal.">C / C++</button>
+            <button type="button" class="star" data-id="cuda" data-note="Kernels, from the ground up.">CUDA</button>
+            <button type="button" class="star" data-id="gpu" data-note="How a workload maps onto the hardware.">GPU
+              architecture</button>
+            <button type="button" class="star" data-id="par" data-note="Splitting work so it runs at once.">Parallel
+              computing</button>
+            <button type="button" class="star" data-id="py"
+              data-note="Data-driven applications and the glue between the rest.">Python</button>
+            <button type="button" class="star" data-id="ml" data-note="Models and how they behave.">Machine
+              learning</button>
+            <button type="button" class="star" data-id="nlp"
+              data-note="Working with noisy, informal language.">NLP</button>
+            <button type="button" class="star" data-id="el"
+              data-note="Resolving mentions into structured identity — the core of IERR.">Entity linking</button>
+            <button type="button" class="star" data-id="pi"
+              data-note="The inference server on modest hardware.">Raspberry Pi</button>
+            <button type="button" class="star" data-id="linux" data-note="What the Pi runs on.">Linux</button>
+            <button type="button" class="star" data-id="edge" data-note="Running models next to the camera.">Edge
+              inference</button>
+            <button type="button" class="star" data-id="cv" data-note="YOLO on the edge.">Computer vision</button>
+            <button type="button" class="star" data-id="mcu"
+              data-note="Small chips that carry out the physical response.">Microcontrollers</button>
+            <button type="button" class="star" data-id="emb"
+              data-note="Software that touches the physical world.">Embedded systems</button>
+            <button type="button" class="star" data-id="proto" data-note="How sensors and devices talk.">Communication
+              protocols</button>
+          </div>
+          <div class="readout" id="sky-readout" aria-live="polite">
+            <div class="readout-main">
+              <strong class="readout-title" id="ro-title">Pick a technology to trace its connections.</strong>
+              <p class="readout-note" id="ro-note">Ringed nodes connect multiple parts of the stack.</p>
+            </div>
+            <div class="readout-links" id="ro-links" hidden></div>
+          </div>
+        </div>
       </section>
     </div>
 
@@ -412,7 +395,7 @@
             </div>
           </div>
           <div class="edu">
-            <p class="label">Qualification history · years in Bikram Sambat</p>
+            <p class="label">Education · years in Anno Domini</p>
             <div class="scroll">
               <table class="rev edu">
                 <thead>
@@ -435,13 +418,13 @@
                     <td>NEB +2</td>
                     <td>National School of Sciences</td>
                     <td>3.92</td>
-                    <td>2081</td>
+                    <td>2024</td>
                   </tr>
                   <tr>
                     <td>SEE</td>
                     <td>Angels' Heart Secondary School</td>
                     <td>3.90</td>
-                    <td>2078</td>
+                    <td>2022</td>
                   </tr>
                 </tbody>
               </table>
@@ -479,8 +462,8 @@
             <p>I'm looking for an entry-level position where I can keep learning and contribute properly.
               Collaborations, research conversations and a good exchange of ideas are welcome too.</p>
             <div class="links"><a href="https://github.com/YugantPuri" target="_blank" rel="noopener noreferrer">GitHub
-                ↗</a><a href="https://www.linkedin.com/in/yugantpuri/" target="_blank"
-                rel="noopener noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+              </a><a href="https://www.linkedin.com/in/yugantpuri/" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a><a href="#top">Back to top</a></div>
           </div>
         </div>
       </section>

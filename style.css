@@ -1,3 +1,106 @@
+/* ── Local fonts (SIL Open Font License, see assets/fonts/LICENSE-*) ── */
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 300 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("assets/fonts/archivo-latin-ext-wdth-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 300 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("assets/fonts/archivo-latin-wdth-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF
+}
+
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("assets/fonts/dm-mono-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+@font-face {
+  font-family: "Reenie Beanie";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/reenie-beanie-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("assets/fonts/source-serif-4-latin-ext-opsz-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("assets/fonts/source-serif-4-latin-opsz-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("assets/fonts/source-serif-4-latin-ext-opsz-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: italic;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("assets/fonts/source-serif-4-latin-opsz-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD
+}
+
 /* ── Base tokens and page defaults ── */
 /* Idea: the portfolio is a component datasheet for part YP-2026. Layout: ruled sections, narrow label column left, content right. Black ink on paper; one ballpoint-blue pen for margin notes. */
 :root {
@@ -1344,159 +1447,70 @@ figcaption {
   }
 }
 
-/* ── 3 Stack: celestial schematic constellation ── */
-.sky-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px 18px;
-  margin-bottom: 14px
-}
-
+/* ── 3 Stack: minimal monochrome constellation ── */
 .sky-filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px
+  gap: 2px 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line)
 }
 
 .sky-filter {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  height: 30px;
-  padding: 0 11px;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  background: var(--paper);
+  position: relative;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 1.5px solid transparent;
+  background: transparent;
   color: var(--mute);
   font: 500 10.5px/1 var(--mono);
-  letter-spacing: .08em;
+  letter-spacing: .09em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: border-color .2s, background .2s, color .2s
-}
-
-.sky-filter span {
-  font-size: 9.5px;
-  opacity: .65
+  transition: color .2s, border-color .2s
 }
 
 .sky-filter:hover {
-  border-color: var(--ink);
   color: var(--ink)
 }
 
 .sky-filter.on {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: var(--paper)
+  color: var(--ink);
+  border-bottom-color: var(--ink)
 }
 
 .sky-filter:focus-visible {
   outline: 2px solid var(--ink);
-  outline-offset: 2px
-}
-
-.sky-coords {
-  font: 400 10.5px/1 var(--mono);
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--mute);
-  font-variant-numeric: tabular-nums
+  outline-offset: 4px;
+  border-radius: 2px
 }
 
 .sky {
   position: relative;
   width: 100%;
-  aspect-ratio: 1000 / 540;
-  border: 1px solid var(--ink);
-  background: var(--paper);
+  aspect-ratio: 1000 / 520;
+  margin-top: 8px;
+  background: transparent;
   overflow: hidden;
   isolation: isolate
 }
 
-.sky::before,
-.sky::after {
-  content: "";
-  position: absolute;
-  pointer-events: none;
-  z-index: 2;
-  width: 10px;
-  height: 10px;
-  border-color: var(--ink);
-  border-style: solid;
-  opacity: .65
-}
-
-.sky::before {
-  top: 8px;
-  left: 8px;
-  border-width: 1px 0 0 1px
-}
-
-.sky::after {
-  bottom: 8px;
-  right: 8px;
-  border-width: 0 1px 1px 0
-}
-
-.sky-field {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 0;
-  pointer-events: none;
-  display: block
-}
-
+.sky-field,
 .sky-map {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: 1;
   pointer-events: none;
   display: block
 }
 
-/* drafting chart SVG primitives */
-.sky-grid line {
-  stroke: var(--line);
-  stroke-width: .7;
-  opacity: .45;
-  vector-effect: non-scaling-stroke
+.sky-field {
+  z-index: 0
 }
 
-.sky-arc {
-  fill: none;
-  stroke: var(--line);
-  stroke-width: .8;
-  stroke-dasharray: 3 5;
-  opacity: .6;
-  vector-effect: non-scaling-stroke
-}
-
-.sky-tick {
-  stroke: var(--ink);
-  stroke-width: 1;
-  opacity: .4;
-  vector-effect: non-scaling-stroke
-}
-
-.sky-sector {
-  fill: var(--mute);
-  font: 500 9.5px var(--mono);
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  opacity: .72;
-  transition: opacity .3s, fill .3s
-}
-
-.sky-sector.on {
-  fill: var(--ink);
-  opacity: 1
+.sky-map {
+  z-index: 1
 }
 
 .sky-hull {
@@ -1505,7 +1519,7 @@ figcaption {
   stroke-width: .9;
   stroke-dasharray: 4 4;
   opacity: 0;
-  transition: opacity .35s
+  transition: opacity .3s
 }
 
 .sky-hull.on {
@@ -1514,34 +1528,28 @@ figcaption {
 
 .sky-edge {
   stroke: var(--ink);
-  stroke-width: 1.15;
+  stroke-width: 1.1;
   stroke-linecap: round;
-  opacity: .26;
-  transition: opacity .28s, stroke .28s, stroke-width .28s;
+  opacity: .24;
+  transition: opacity .26s, stroke-width .26s;
   vector-effect: non-scaling-stroke
 }
 
 .sky-edge.cross {
   stroke-dasharray: 4 4;
-  opacity: .2
+  opacity: .18
 }
 
 .sky-edge.near {
-  opacity: .52;
+  opacity: .48;
   stroke-dasharray: 3 4
 }
 
-.sky-edge.on {
-  opacity: 1;
-  stroke: var(--ink);
-  stroke-width: 1.9;
-  stroke-dasharray: none
-}
-
+.sky-edge.on,
 .sky-edge.trace {
   opacity: 1;
   stroke: var(--ink);
-  stroke-width: 2;
+  stroke-width: 1.8;
   stroke-dasharray: none
 }
 
@@ -1565,10 +1573,7 @@ figcaption {
   z-index: 3;
   display: grid;
   place-items: center;
-  font: 500 10.5px/1.12 var(--mono);
-  letter-spacing: .03em;
-  text-transform: uppercase;
-  transition: opacity .28s, color .25s
+  transition: opacity .26s
 }
 
 .sky .star:focus-visible {
@@ -1576,7 +1581,6 @@ figcaption {
   outline-offset: 2px
 }
 
-/* star glyph */
 .sky .star::before {
   content: "";
   position: relative;
@@ -1588,10 +1592,9 @@ figcaption {
   background: var(--paper);
   border: 1.5px solid var(--ink);
   box-shadow: 0 0 0 2px var(--paper);
-  transition: transform .28s cubic-bezier(.25, .9, .3, 1.2), background .22s, border-color .22s, box-shadow .22s
+  transition: transform .26s cubic-bezier(.25, .9, .3, 1.2), background .2s, box-shadow .2s
 }
 
-/* outer halo / reticle */
 .sky .star::after {
   content: "";
   position: absolute;
@@ -1605,14 +1608,13 @@ figcaption {
   border: 1px solid var(--ink);
   opacity: 0;
   transform: scale(.65);
-  transition: opacity .28s, transform .32s cubic-bezier(.2, .9, .3, 1), border-color .25s;
+  transition: opacity .26s, transform .3s cubic-bezier(.2, .9, .3, 1);
   pointer-events: none
 }
 
-/* star classes by structural role */
 .sky .star[data-role="hub"] {
   --s: 10px;
-  --h: 26px
+  --h: 24px
 }
 
 .sky .star[data-role="hub"]::before {
@@ -1620,21 +1622,19 @@ figcaption {
 }
 
 .sky .star[data-role="hub"]::after {
-  opacity: .3;
+  opacity: .28;
   transform: scale(1)
 }
 
 .sky .star[data-role="research"] {
   --s: 9px;
-  --h: 26px
+  --h: 24px
 }
 
 .sky .star[data-role="research"]::after {
-  opacity: .65;
+  opacity: .55;
   border-style: dashed;
-  border-color: var(--ink);
-  transform: scale(1);
-  animation: star-spin 22s linear infinite
+  transform: scale(1)
 }
 
 .sky .star[data-role="hw"]::before {
@@ -1642,25 +1642,18 @@ figcaption {
   transform: rotate(45deg)
 }
 
-@keyframes star-spin {
-  to {
-    rotate: 360deg
-  }
-}
-
-/* readable label offset into open sky */
 .sky .star .star-lbl {
   position: absolute;
   white-space: nowrap;
   pointer-events: none;
-  font: 600 10px/1.15 var(--mono);
+  font: 500 10px/1.15 var(--mono);
   letter-spacing: .05em;
   text-transform: uppercase;
   color: var(--ink);
   padding: 2px 5px;
   border-radius: 2px;
-  background: color-mix(in srgb, var(--paper) 88%, transparent);
-  transition: color .25s, background .25s, opacity .28s
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  transition: color .2s, background .2s, border-color .2s
 }
 
 .sky .star[data-pos="top"] .star-lbl {
@@ -1687,22 +1680,16 @@ figcaption {
   translate: 0 -50%
 }
 
-.sky .star[data-role="hub"] .star-lbl {
-  font-weight: 500;
-  font-size: 10.5px
-}
-
-/* hover / pin / filter emphasis */
 .sky .star:hover::before {
-  transform: scale(1.35)
+  transform: scale(1.3)
 }
 
 .sky .star[data-role="hw"]:hover::before {
-  transform: rotate(45deg) scale(1.3)
+  transform: rotate(45deg) scale(1.25)
 }
 
 .sky .star:hover::after {
-  opacity: .75;
+  opacity: .65;
   transform: scale(1.05)
 }
 
@@ -1711,24 +1698,15 @@ figcaption {
 }
 
 .sky.lit .sky-edge {
-  opacity: .09
+  opacity: .08
 }
 
 .sky.lit .star.near {
   opacity: 1
 }
 
-.sky.lit .star.near::before {
-  border-color: var(--ink);
-  background: var(--paper)
-}
-
-.sky.lit .star.near[data-role="hub"]::before {
-  background: var(--ink)
-}
-
 .sky.lit .star.near::after {
-  opacity: .42;
+  opacity: .38;
   transform: scale(1)
 }
 
@@ -1739,20 +1717,18 @@ figcaption {
 
 .sky.lit .star.on::before {
   background: var(--ink);
-  border-color: var(--ink);
-  transform: scale(1.45);
+  transform: scale(1.4);
   box-shadow: 0 0 0 3px var(--paper)
 }
 
 .sky.lit .star.on[data-role="hw"]::before {
-  transform: rotate(45deg) scale(1.4)
+  transform: rotate(45deg) scale(1.35)
 }
 
 .sky.lit .star.on::after {
   opacity: 1;
-  border-color: var(--ink);
   border-style: solid;
-  transform: scale(1.3)
+  transform: scale(1.28)
 }
 
 .sky.lit .star.on .star-lbl {
@@ -1764,10 +1740,7 @@ figcaption {
   opacity: .42
 }
 
-.sky.lit .sky-edge.on {
-  opacity: 1
-}
-
+.sky.lit .sky-edge.on,
 .sky.lit .sky-edge.trace {
   opacity: 1
 }
@@ -1778,61 +1751,31 @@ figcaption {
 }
 
 .sky.lit .star.trace::before {
-  border-color: var(--ink)
+  background: var(--ink)
 }
 
 .sky.lit .star.trace .star-lbl {
   border: 1px solid var(--ink)
 }
 
-/* handwritten margin note inside open sky corner */
-.sky-note {
-  position: absolute;
-  right: 18px;
-  bottom: 14px;
-  z-index: 2;
-  font-size: 22px;
-  opacity: .78;
-  pointer-events: none;
-  transform: rotate(-2.2deg)
-}
-
-/* structured readout strip below the chart */
+/* open hairline readout underneath */
 .readout {
-  margin-top: 16px;
-  border: 1px solid var(--ink);
-  background: var(--paper);
-  padding: 14px 18px;
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
   display: grid;
   gap: 10px
-}
-
-.readout-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 6px 16px;
-  padding-bottom: 8px;
-  border-bottom: 1px dotted var(--line);
-  font: 500 10px/1.2 var(--mono);
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: var(--mute);
-  font-variant-numeric: tabular-nums
-}
-
-.readout-code {
 }
 
 .readout-main {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 6px 16px
+  gap: 6px 14px
 }
 
 .readout-title {
-  font: 700 20px/1.1 var(--display);
+  font: 700 18px/1.15 var(--display);
   font-stretch: 72%;
   text-transform: uppercase;
   letter-spacing: .01em
@@ -1848,8 +1791,7 @@ figcaption {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 8px;
-  padding-top: 2px
+  gap: 6px 8px
 }
 
 .readout-links[hidden] {
@@ -1867,7 +1809,6 @@ figcaption {
 .ro-chip {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
   padding: 4px 9px;
   border: 1px solid var(--line);
   border-radius: 99px;
@@ -1892,12 +1833,7 @@ figcaption {
 }
 
 .ro-chip.proj {
-  color: var(--ink)
-}
-
-.ro-chip.proj:hover {
-  background: var(--ink);
-  color: var(--paper)
+  border-color: var(--ink)
 }
 
 .ro-sep {
@@ -1930,26 +1866,8 @@ figcaption {
     text-align: left
   }
 
-  .sky-note {
-    display: none
-  }
-
-  .sky-coords {
-    display: none
-  }
-
-  .readout {
-    padding: 12px 14px
-  }
-
   .ro-sep {
     display: none
-  }
-}
-
-@media (prefers-reduced-motion:reduce) {
-  .sky .star[data-role="research"]::after {
-    animation: none
   }
 }
 
@@ -2235,7 +2153,7 @@ figcaption {
   .skip,
   .fluid-cursor,
   .more,
-  .sky-toolbar,
+  .sky-filters,
   .sky-field {
     display: none
   }
@@ -2253,9 +2171,6 @@ figcaption {
     padding-inline: 0
   }
 
-  .sky {
-    border-color: #000
-  }
 
   .sky .star .star-lbl {
     background: #fff
