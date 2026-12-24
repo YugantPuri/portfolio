@@ -30,15 +30,15 @@
 
     const LAYOUTS = {
       wide: { w: 1000, h: 520 },
-      tall: { w: 420, h: 740 }
+      tall: { w: 420, h: 830 }
     };
 
     const NODES = {
-      cpp:   { role: "hub",      projects: ["YP-GPU", "YP-EMB"],  d: [115, 212, "top"],    m: [90, 212, "top"] },
+      cpp:   { role: "hub",      projects: ["YP-GPU", "YP-EMB", "YP-SKY", "YP-SDK"], d: [115, 212, "top"],    m: [90, 212, "top"] },
       cuda:  { role: "std",      projects: ["YP-GPU"],            d: [228, 104, "top"],    m: [120, 96, "top"] },
       gpu:   { role: "std",      projects: ["YP-GPU"],            d: [378, 72, "top"],     m: [280, 74, "top"] },
       par:   { role: "std",      projects: ["YP-GPU"],            d: [525, 118, "top"],    m: [336, 152, "top"] },
-      py:    { role: "hub",      projects: ["YP-IER", "YP-EDGE"], d: [452, 244, "top"],    m: [146, 314, "top"] },
+      py:    { role: "hub",      projects: ["YP-IER", "YP-EDGE", "YP-SHA", "YP-BOT"], d: [452, 244, "top"],    m: [146, 314, "top"] },
       ml:    { role: "hub",      projects: ["YP-IER", "YP-EDGE"], d: [622, 194, "top"],    m: [248, 252, "top"] },
       nlp:   { role: "std",      projects: ["YP-IER"],            d: [778, 122, "top"],    m: [338, 304, "bottom"] },
       el:    { role: "research", projects: ["YP-IER"],            d: [898, 188, "bottom"], m: [336, 408, "bottom"] },
@@ -48,7 +48,11 @@
       pi:    { role: "hub",      projects: ["YP-EDGE", "YP-EMB"], d: [356, 318, "top"],    m: [96, 406, "top"] },
       emb:   { role: "hub",      projects: ["YP-EMB"],            d: [186, 352, "left"],   m: [96, 566, "top"] },
       mcu:   { role: "hw",       projects: ["YP-EDGE", "YP-EMB"], d: [284, 462, "bottom"], m: [212, 668, "bottom"] },
-      proto: { role: "hw",       projects: ["YP-EMB"],            d: [108, 454, "bottom"], m: [88, 678, "bottom"] }
+      proto: { role: "hw",       projects: ["YP-EMB"],            d: [108, 454, "bottom"], m: [88, 678, "bottom"] },
+      algo:  { role: "hub",      projects: ["YP-SKY", "YP-SDK", "YP-SHA"], d: [268, 212, "top"], m: [208, 170, "top"] },
+      sfml:  { role: "std",      projects: ["YP-SDK"],            d: [78, 92, "top"],      m: [58, 132, "top"] },
+      hash:  { role: "std",      projects: ["YP-SHA"],            d: [886, 390, "bottom"], m: [110, 776, "bottom"] },
+      bot:   { role: "std",      projects: ["YP-BOT"],            d: [762, 462, "bottom"], m: [308, 776, "bottom"] }
     };
 
     const EDGES = [
@@ -70,10 +74,35 @@
       { a: "cpp",   b: "emb",   cross: true },
       { a: "emb",   b: "mcu" },
       { a: "emb",   b: "proto" },
-      { a: "mcu",   b: "proto" }
+      { a: "mcu",   b: "proto" },
+      { a: "cpp",   b: "algo" },
+      { a: "cpp",   b: "sfml" },
+      { a: "py",    b: "hash",  cross: true },
+      { a: "algo",  b: "hash",  cross: true },
+      { a: "py",    b: "bot",   cross: true }
     ];
 
     const PROJECTS = {
+      "YP-SKY": {
+        name: "SkyRoute",
+        note: "Aircraft routing in C++ with graph search and priority queues.",
+        nodes: ["cpp", "algo"]
+      },
+      "YP-SDK": {
+        name: "Sudoku Solver",
+        note: "Backtracking in C++ behind an SFML interface.",
+        nodes: ["sfml", "cpp", "algo"]
+      },
+      "YP-SHA": {
+        name: "SHA-1 From Scratch",
+        note: "A hash function rebuilt in Python.",
+        nodes: ["py", "algo", "hash"]
+      },
+      "YP-BOT": {
+        name: "Class Reminder Bot",
+        note: "A Python Discord bot for a class timetable.",
+        nodes: ["py", "bot"]
+      },
       "YP-IER": {
         name: "Internet Entity Recognition",
         note: "From Python and ML through NLP into entity linking beyond conventional names.",

@@ -1845,8 +1845,8 @@ figcaption {
 
 @media (max-width:740px) {
   .sky {
-    aspect-ratio: 420 / 740;
-    max-height: 78svh
+    aspect-ratio: 420 / 830;
+    max-height: 88svh
   }
 
   .sky .star .star-lbl {

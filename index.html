@@ -7,7 +7,7 @@
   <title>Yugant Puri</title>
   <meta name="description"
     content="Yugant Puri, computer engineering student. Entity recognition research, GPU computing, edge vision and embedded systems.">
-  <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 256x256">
+  <link rel="icon" href="favicon.ico?v=2" type="image/x-icon" sizes="16x16 32x32 48x48 256x256">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -126,7 +126,31 @@
           </details>
           <details class="proj">
             <summary class="dev">
-              <span class="pn">YP-GPU<small>Option 02</small></span>
+              <span class="pn">YP-SKY<small>Option 02</small></span>
+              <span class="info">
+                <h3>SkyRoute</h3><span class="desc">A console simulation of aircraft routing and airport capacity, where routes are recalculated as conditions change.</span><span class="tag">C++17</span><span class="tag">Graphs</span><span class="tag">Dijkstra</span><span
+                  class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status done">Completed</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>Airports and routes form a weighted graph. Weather, closures, congestion and emergencies change which path an aircraft takes. A simulation, not an air traffic control system.</p>
+              </div>
+              <div class="bit">
+                <h4>Inside</h4>
+                <p>Dijkstra routing, BFS connectivity checks, a min-heap for aircraft priority, fuel feasibility checks, waiting queues and built-in self-tests.</p>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri/SkyRoute" target="_blank"
+                  rel="noopener noreferrer">SkyRoute on GitHub ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-GPU<small>Option 03</small></span>
               <span class="info">
                 <h3>GPU Computing</h3><span class="desc">Learning parallel computing from the kernel up, and how a
                   workload maps onto GPU hardware.</span><span class="tag">CUDA</span><span class="tag">C++</span><span
@@ -155,7 +179,7 @@
           </details>
           <details class="proj">
             <summary class="dev">
-              <span class="pn">YP-EDGE<small>Option 03</small></span>
+              <span class="pn">YP-EDGE<small>Option 04</small></span>
               <span class="info">
                 <h3>Edge Vision Systems</h3><span class="desc">A distributed vision experiment. A Raspberry Pi runs YOLO
                   inference on a network camera stream, and a small microcontroller carries out the
@@ -194,7 +218,7 @@
           </details>
           <details class="proj">
             <summary class="dev">
-              <span class="pn">YP-EMB<small>Option 04</small></span>
+              <span class="pn">YP-EMB<small>Option 05</small></span>
               <span class="info">
                 <h3>Embedded Experiments</h3><span class="desc">Working close to the hardware: microcontrollers, sensor
                   interfaces, communication protocols, and systems that touch the physical world.</span><span
@@ -219,6 +243,66 @@
               <div class="bit">
                 <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri" target="_blank"
                   rel="noopener noreferrer">GitHub profile ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-SDK<small>Option 06</small></span>
+              <span class="info">
+                <h3>Sudoku Solver</h3><span class="desc">A desktop Sudoku game with a backtracking solver, hints and built-in puzzles.</span><span class="tag">C++17</span><span class="tag">SFML</span><span class="tag">Backtracking</span><span
+                  class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status done">Completed</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>A graphical Sudoku board with random puzzle, hint, solve and reset controls, built with CMake and SFML.</p>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri/SudokuSolver" target="_blank"
+                  rel="noopener noreferrer">SudokuSolver on GitHub ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-SHA<small>Option 07</small></span>
+              <span class="info">
+                <h3>SHA-1 From Scratch</h3><span class="desc">The SHA-1 hash function written out step by step in Python, to see how it works.</span><span class="tag">Python</span><span class="tag">Hashing</span><span class="tag">Bit operations</span><span
+                  class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status learning">Learning</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>Padding, message schedule and the 80 compression rounds, without a hashing library. A learning exercise, not for security use.</p>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri/SHA1" target="_blank"
+                  rel="noopener noreferrer">SHA1 on GitHub ↗</a>
+              </div>
+            </div>
+          </details>
+          <details class="proj">
+            <summary class="dev">
+              <span class="pn">YP-BOT<small>Option 08</small></span>
+              <span class="info">
+                <h3>Class Reminder Bot</h3><span class="desc">A Discord bot that answers timetable questions for a class and handles cancellations.</span><span class="tag">Python</span><span class="tag">discord.py</span><span class="tag">Automation</span><span
+                  class="more" aria-hidden="true"></span>
+              </span>
+              <span class="status progress">In progress</span>
+            </summary>
+            <div class="detail">
+              <div class="bit">
+                <h4>Overview</h4>
+                <p>Commands for today's remaining classes, tomorrow and the week, group-aware by Discord role, with cancellations limited to the class representative.</p>
+              </div>
+              <div class="bit">
+                <h4>Code</h4><a class="text-link" href="https://github.com/YugantPuri/ReminderBot" target="_blank"
+                  rel="noopener noreferrer">ReminderBot on GitHub ↗</a>
               </div>
             </div>
           </details>
@@ -323,6 +407,10 @@
             <button type="button" class="sky-filter" data-project="YP-GPU" aria-pressed="false">YP-GPU</button>
             <button type="button" class="sky-filter" data-project="YP-EDGE" aria-pressed="false">YP-EDGE</button>
             <button type="button" class="sky-filter" data-project="YP-EMB" aria-pressed="false">YP-EMB</button>
+            <button type="button" class="sky-filter" data-project="YP-SKY" aria-pressed="false">YP-SKY</button>
+            <button type="button" class="sky-filter" data-project="YP-SDK" aria-pressed="false">YP-SDK</button>
+            <button type="button" class="sky-filter" data-project="YP-SHA" aria-pressed="false">YP-SHA</button>
+            <button type="button" class="sky-filter" data-project="YP-BOT" aria-pressed="false">YP-BOT</button>
           </div>
           <div class="sky" role="region" aria-label="Interactive technology constellation">
             <canvas class="sky-field" aria-hidden="true"></canvas>
@@ -354,6 +442,14 @@
               data-note="Software that touches the physical world.">Embedded systems</button>
             <button type="button" class="star" data-id="proto" data-note="How sensors and devices talk.">Communication
               protocols</button>
+            <button type="button" class="star" data-id="algo"
+              data-note="Graph search, heaps and backtracking.">Algorithms</button>
+            <button type="button" class="star" data-id="sfml"
+              data-note="Windows, input and drawing for the Sudoku game.">SFML</button>
+            <button type="button" class="star" data-id="hash"
+              data-note="SHA-1, written out to understand it.">Hashing</button>
+            <button type="button" class="star" data-id="bot"
+              data-note="Timetable commands for a class server.">Discord bots</button>
           </div>
           <div class="readout" id="sky-readout" aria-live="polite">
             <div class="readout-main">
