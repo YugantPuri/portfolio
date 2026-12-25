@@ -259,6 +259,9 @@
         return pnEl && pnEl.textContent.includes(pn);
       });
       if (match) {
+        for (let p = match.parentElement; p; p = p.parentElement) {
+          if (p.tagName === "DETAILS") p.open = true;
+        }
         match.open = true;
         match.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "center" });
       }
