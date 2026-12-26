@@ -34,52 +34,52 @@
     };
 
     const NODES = {
-      cpp:   { role: "hub",      projects: ["YP-GPU", "YP-EMB", "YP-SKY", "YP-SDK"], d: [115, 212, "top"],    m: [90, 212, "top"] },
-      cuda:  { role: "std",      projects: ["YP-GPU"],            d: [228, 104, "top"],    m: [120, 96, "top"] },
-      gpu:   { role: "std",      projects: ["YP-GPU"],            d: [378, 72, "top"],     m: [280, 74, "top"] },
-      par:   { role: "std",      projects: ["YP-GPU"],            d: [525, 118, "top"],    m: [336, 152, "top"] },
-      py:    { role: "hub",      projects: ["YP-IER", "YP-EDGE", "YP-SHA", "YP-BOT"], d: [452, 244, "top"],    m: [146, 314, "top"] },
-      ml:    { role: "hub",      projects: ["YP-IER", "YP-EDGE"], d: [622, 194, "top"],    m: [248, 252, "top"] },
-      nlp:   { role: "std",      projects: ["YP-IER"],            d: [778, 122, "top"],    m: [338, 304, "bottom"] },
-      el:    { role: "research", projects: ["YP-IER"],            d: [898, 188, "bottom"], m: [336, 408, "bottom"] },
-      cv:    { role: "std",      projects: ["YP-EDGE"],           d: [760, 314, "bottom"], m: [262, 468, "bottom"] },
-      edge:  { role: "hub",      projects: ["YP-EDGE"],           d: [614, 382, "bottom"], m: [256, 566, "bottom"] },
-      linux: { role: "std",      projects: ["YP-EDGE"],           d: [468, 366, "top"],    m: [164, 480, "top"] },
-      pi:    { role: "hub",      projects: ["YP-EDGE", "YP-EMB"], d: [356, 318, "top"],    m: [96, 406, "top"] },
-      emb:   { role: "hub",      projects: ["YP-EMB"],            d: [186, 352, "left"],   m: [96, 566, "top"] },
-      mcu:   { role: "hw",       projects: ["YP-EDGE", "YP-EMB"], d: [284, 462, "bottom"], m: [212, 668, "bottom"] },
-      proto: { role: "hw",       projects: ["YP-EMB"],            d: [108, 454, "bottom"], m: [88, 678, "bottom"] },
-      algo:  { role: "hub",      projects: ["YP-SKY", "YP-SDK", "YP-SHA"], d: [268, 212, "top"], m: [208, 170, "top"] },
-      sfml:  { role: "std",      projects: ["YP-SDK"],            d: [78, 92, "top"],      m: [58, 132, "top"] },
-      hash:  { role: "std",      projects: ["YP-SHA"],            d: [886, 390, "bottom"], m: [110, 776, "bottom"] },
-      bot:   { role: "std",      projects: ["YP-BOT"],            d: [762, 462, "bottom"], m: [308, 776, "bottom"] }
+      cpp: { role: "hub", projects: ["YP-GPU", "YP-EMB", "YP-SKY", "YP-SDK"], d: [115, 212, "top"], m: [90, 212, "top"] },
+      cuda: { role: "std", projects: ["YP-GPU"], d: [228, 104, "top"], m: [120, 96, "top"] },
+      gpu: { role: "std", projects: ["YP-GPU"], d: [378, 72, "top"], m: [280, 74, "top"] },
+      par: { role: "std", projects: ["YP-GPU"], d: [525, 118, "top"], m: [336, 152, "top"] },
+      py: { role: "hub", projects: ["YP-IER", "YP-EDGE", "YP-SHA", "YP-BOT"], d: [452, 244, "top"], m: [146, 314, "top"] },
+      ml: { role: "hub", projects: ["YP-IER", "YP-EDGE"], d: [622, 194, "top"], m: [248, 252, "top"] },
+      nlp: { role: "std", projects: ["YP-IER"], d: [778, 122, "top"], m: [338, 304, "bottom"] },
+      el: { role: "research", projects: ["YP-IER"], d: [898, 188, "bottom"], m: [336, 408, "bottom"] },
+      cv: { role: "std", projects: ["YP-EDGE"], d: [760, 314, "bottom"], m: [262, 468, "bottom"] },
+      edge: { role: "hub", projects: ["YP-EDGE"], d: [614, 382, "bottom"], m: [256, 566, "bottom"] },
+      linux: { role: "std", projects: ["YP-EDGE"], d: [468, 366, "top"], m: [164, 480, "top"] },
+      pi: { role: "hub", projects: ["YP-EDGE", "YP-EMB"], d: [356, 318, "top"], m: [96, 406, "top"] },
+      emb: { role: "hub", projects: ["YP-EMB"], d: [186, 352, "left"], m: [96, 566, "top"] },
+      mcu: { role: "hw", projects: ["YP-EDGE", "YP-EMB"], d: [284, 462, "bottom"], m: [212, 668, "bottom"] },
+      proto: { role: "hw", projects: ["YP-EMB"], d: [108, 454, "bottom"], m: [88, 678, "bottom"] },
+      algo: { role: "hub", projects: ["YP-SKY", "YP-SDK", "YP-SHA"], d: [268, 212, "top"], m: [208, 170, "top"] },
+      sfml: { role: "std", projects: ["YP-SDK"], d: [78, 92, "top"], m: [58, 132, "top"] },
+      hash: { role: "std", projects: ["YP-SHA"], d: [886, 390, "bottom"], m: [110, 776, "bottom"] },
+      bot: { role: "std", projects: ["YP-BOT"], d: [762, 462, "bottom"], m: [308, 776, "bottom"] }
     };
 
     const EDGES = [
-      { a: "cpp",   b: "cuda" },
-      { a: "cuda",  b: "gpu" },
-      { a: "gpu",   b: "par" },
-      { a: "par",   b: "ml",    cross: true },
-      { a: "cpp",   b: "py",    cross: true },
-      { a: "py",    b: "ml" },
-      { a: "ml",    b: "nlp" },
-      { a: "nlp",   b: "el" },
-      { a: "ml",    b: "cv",    cross: true },
-      { a: "py",    b: "pi",    cross: true },
-      { a: "cv",    b: "edge" },
-      { a: "edge",  b: "linux" },
+      { a: "cpp", b: "cuda" },
+      { a: "cuda", b: "gpu" },
+      { a: "gpu", b: "par" },
+      { a: "par", b: "ml", cross: true },
+      { a: "cpp", b: "py", cross: true },
+      { a: "py", b: "ml" },
+      { a: "ml", b: "nlp" },
+      { a: "nlp", b: "el" },
+      { a: "ml", b: "cv", cross: true },
+      { a: "py", b: "pi", cross: true },
+      { a: "cv", b: "edge" },
+      { a: "edge", b: "linux" },
       { a: "linux", b: "pi" },
-      { a: "edge",  b: "mcu",   cross: true },
-      { a: "pi",    b: "emb",   cross: true },
-      { a: "cpp",   b: "emb",   cross: true },
-      { a: "emb",   b: "mcu" },
-      { a: "emb",   b: "proto" },
-      { a: "mcu",   b: "proto" },
-      { a: "cpp",   b: "algo" },
-      { a: "cpp",   b: "sfml" },
-      { a: "py",    b: "hash",  cross: true },
-      { a: "algo",  b: "hash",  cross: true },
-      { a: "py",    b: "bot",   cross: true }
+      { a: "edge", b: "mcu", cross: true },
+      { a: "pi", b: "emb", cross: true },
+      { a: "cpp", b: "emb", cross: true },
+      { a: "emb", b: "mcu" },
+      { a: "emb", b: "proto" },
+      { a: "mcu", b: "proto" },
+      { a: "cpp", b: "algo" },
+      { a: "cpp", b: "sfml" },
+      { a: "py", b: "hash", cross: true },
+      { a: "algo", b: "hash", cross: true },
+      { a: "py", b: "bot", cross: true }
     ];
 
     const PROJECTS = {
@@ -171,6 +171,11 @@
     };
 
     /* State */
+    const AUTO_DWELL = 5000;
+    const cycleOrder = filterBtns.map(b => b.dataset.project).filter(p => p && p !== "all" && PROJECTS[p]);
+    let autoPlay = !calm.matches && cycleOrder.length > 0;
+    let cycleIdx = -1;
+    let autoTimer = null;
     let layoutKey = narrow.matches ? "tall" : "wide";
     let pinnedId = null;
     let hoveredId = null;
@@ -287,6 +292,7 @@
           chip.className = "ro-chip";
           chip.textContent = `${nb.dataset.label} →`;
           chip.addEventListener("click", () => {
+            stopAuto();
             pinnedId = nid;
             activeProject = "all";
             syncFilterUI();
@@ -311,6 +317,7 @@
             pchip.className = "ro-chip proj";
             pchip.textContent = pn;
             pchip.addEventListener("click", () => {
+              stopAuto();
               pinnedId = null;
               activeProject = pn;
               syncFilterUI();
@@ -335,6 +342,7 @@
           chip.className = "ro-chip";
           chip.textContent = btnById.get(nid).dataset.label;
           chip.addEventListener("click", () => {
+            stopAuto();
             pinnedId = nid;
             renderState();
             burstFrom(nid);
@@ -364,8 +372,41 @@
       filterBtns.forEach(btn => {
         const on = btn.dataset.project === activeProject;
         btn.classList.toggle("on", on);
+        btn.classList.remove("auto");
+        if (on && autoPlay && activeProject !== "all" && !hoveredId) {
+          void btn.offsetWidth;
+          btn.style.setProperty("--dwell", `${AUTO_DWELL}ms`);
+          btn.classList.add("auto");
+        }
         btn.setAttribute("aria-pressed", String(on));
       });
+    };
+
+    const stopAuto = () => {
+      if (!autoPlay) return;
+      autoPlay = false;
+      clearTimeout(autoTimer);
+      autoTimer = null;
+      syncFilterUI();
+    };
+
+    const stepAuto = () => {
+      if (!autoPlay || !visible || calm.matches) return;
+      if (hoveredId || pinnedId) {
+        autoTimer = setTimeout(stepAuto, 700);
+        return;
+      }
+      cycleIdx = (cycleIdx + 1) % cycleOrder.length;
+      activeProject = cycleOrder[cycleIdx];
+      syncFilterUI();
+      renderState();
+      burstProject(activeProject);
+      autoTimer = setTimeout(stepAuto, AUTO_DWELL);
+    };
+
+    const startAuto = () => {
+      if (!autoPlay || !visible || calm.matches || autoTimer) return;
+      autoTimer = setTimeout(stepAuto, cycleIdx < 0 ? 750 : AUTO_DWELL);
     };
 
     const burstFrom = id => {
@@ -448,9 +489,9 @@
         const p = nodePhys[id];
 
         let tx = Math.sin(now * p.freqX + p.phase) * p.ampX * driftScale
-               + Math.cos(now * p.freqY * 0.63 + p.phase * 1.4) * p.ampX * 0.35 * driftScale;
+          + Math.cos(now * p.freqY * 0.63 + p.phase * 1.4) * p.ampX * 0.35 * driftScale;
         let ty = Math.cos(now * p.freqY + p.phase * 1.1) * p.ampY * driftScale
-               + Math.sin(now * p.freqX * 0.57 + p.phase) * p.ampY * 0.35 * driftScale;
+          + Math.sin(now * p.freqX * 0.57 + p.phase) * p.ampY * 0.35 * driftScale;
 
         if (pointer.inside) {
           const dx = curX - bx;
@@ -595,6 +636,7 @@
       });
       b.addEventListener("click", e => {
         e.stopPropagation();
+        stopAuto();
         pinnedId = pinnedId === id ? null : id;
         if (pinnedId) {
           activeProject = "all";
@@ -607,6 +649,7 @@
 
     filterBtns.forEach(btn => {
       btn.addEventListener("click", () => {
+        stopAuto();
         const pn = btn.dataset.project;
         activeProject = pn;
         pinnedId = null;
@@ -637,6 +680,7 @@
     });
     document.addEventListener("keydown", e => {
       if (e.key === "Escape" && (pinnedId || hoveredId || activeProject !== "all")) {
+        stopAuto();
         pinnedId = null;
         hoveredId = null;
         activeProject = "all";
@@ -655,19 +699,30 @@
     }
     narrow.addEventListener("change", buildMap);
     calm.addEventListener("change", () => {
-      if (calm.matches) drawCanvas(performance.now());
-      else ensureLoop();
+      if (calm.matches) {
+        stopAuto();
+        drawCanvas(performance.now());
+      } else {
+        ensureLoop();
+      }
     });
 
     if ("IntersectionObserver" in window) {
       new IntersectionObserver(entries => {
         visible = entries[0].isIntersecting;
-        if (visible) ensureLoop();
+        if (visible) {
+          ensureLoop();
+          startAuto();
+        } else if (autoTimer) {
+          clearTimeout(autoTimer);
+          autoTimer = null;
+        }
       }, { rootMargin: "120px" }).observe(sky);
     }
 
     buildMap();
     ensureLoop();
+    startAuto();
   }
 
   /* Printing a datasheet should include everything */

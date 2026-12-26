@@ -46,12 +46,16 @@
     link.click();
   }
 
+  function showHelp() {
+    Object.entries(commands).forEach(([name, [text]]) => print(name.padEnd(10) + text));
+  }
+
   const commands = {
-    help: ["List commands", () => Object.entries(commands).forEach(([name, [text]]) => print(name.padEnd(10) + text))],
+    help: ["List commands", showHelp],
+    work: ["Go to Work", () => go("work", "Work")],
+    research: ["Go to Lab", () => go("research", "Research")],
+    stack: ["Go to Stack", () => go("stack", "Stack")],
     about: ["Go to About", () => go("about", "About")],
-    work: ["Go to projects", () => go("work", "Work")],
-    research: ["Go to research", () => go("research", "Research")],
-    notes: ["Go to Field Notes", () => go("notes", "Field Notes")],
     contact: ["Go to Contact", () => go("contact", "Contact")],
     github: ["Open GitHub", () => open("github.com", "GitHub")],
     linkedin: ["Open LinkedIn", () => open("linkedin.com", "LinkedIn")],
@@ -156,6 +160,8 @@
   listen(root, "click", e => {
     if (e.target !== input && !e.target.closest("button") && getSelection().isCollapsed) input.focus({ preventScroll: true });
   });
+
+  showHelp();
 
   listen(opener, "click", () => toggle(true));
   listen(closer, "click", () => toggle(false));

@@ -1553,7 +1553,7 @@ figcaption {
   letter-spacing: .09em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: color .2s, border-color .2s
+  transition: color .28s, border-color .28s
 }
 
 .sky-filter:hover {
@@ -1563,6 +1563,32 @@ figcaption {
 .sky-filter.on {
   color: var(--ink);
   border-bottom-color: var(--ink)
+}
+
+.sky-filter.auto {
+  border-bottom-color: var(--line)
+}
+
+.sky-filter.auto::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1.5px;
+  height: 1.5px;
+  background: var(--ink);
+  transform-origin: left;
+  animation: sky-dwell var(--dwell, 3.4s) linear forwards
+}
+
+@keyframes sky-dwell {
+  from {
+    transform: scaleX(0)
+  }
+
+  to {
+    transform: scaleX(1)
+  }
 }
 
 .sky-filter:focus-visible {
@@ -1605,7 +1631,7 @@ figcaption {
   stroke-width: .9;
   stroke-dasharray: 4 4;
   opacity: 0;
-  transition: opacity .3s
+  transition: opacity .48s cubic-bezier(.25, .8, .25, 1)
 }
 
 .sky-hull.on {
@@ -1617,7 +1643,7 @@ figcaption {
   stroke-width: 1.1;
   stroke-linecap: round;
   opacity: .24;
-  transition: opacity .26s, stroke-width .26s;
+  transition: opacity .45s cubic-bezier(.25, .8, .25, 1), stroke-width .45s cubic-bezier(.25, .8, .25, 1);
   vector-effect: non-scaling-stroke
 }
 
@@ -1659,7 +1685,7 @@ figcaption {
   z-index: 3;
   display: grid;
   place-items: center;
-  transition: opacity .26s
+  transition: opacity .45s cubic-bezier(.25, .8, .25, 1)
 }
 
 .sky .star:focus-visible {
